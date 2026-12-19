@@ -4,7 +4,7 @@
       "feedback_url": "https://t.me/OUTAGE_CHAT",
       "queues": {
         "1.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -32,7 +32,7 @@
           ]
         },
         "1.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -60,7 +60,7 @@
           ]
         },
         "2.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -77,8 +77,8 @@
             "on",
             "on",
             "on",
-            "on",
-            "on",
+            "off",
+            "off",
             "on",
             "on",
             "on",
@@ -88,7 +88,7 @@
           ]
         },
         "2.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -105,8 +105,8 @@
             "on",
             "on",
             "on",
-            "on",
-            "on",
+            "off",
+            "off",
             "on",
             "on",
             "on",
@@ -116,7 +116,7 @@
           ]
         },
         "3.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -135,8 +135,8 @@
             "on",
             "on",
             "on",
-            "on",
-            "on",
+            "off",
+            "off",
             "on",
             "on",
             "on",
@@ -144,7 +144,7 @@
           ]
         },
         "3.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -172,7 +172,7 @@
           ]
         },
         "4.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -191,8 +191,8 @@
             "on",
             "on",
             "on",
-            "on",
-            "on",
+            "off",
+            "off",
             "on",
             "on",
             "on",
@@ -200,7 +200,7 @@
           ]
         },
         "4.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -228,7 +228,7 @@
           ]
         },
         "5.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -256,7 +256,7 @@
           ]
         },
         "5.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -284,7 +284,7 @@
           ]
         },
         "6.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -299,8 +299,8 @@
             "on",
             "on",
             "on",
-            "on",
-            "on",
+            "off",
+            "off",
             "on",
             "on",
             "on",
@@ -312,7 +312,7 @@
           ]
         },
         "6.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -327,8 +327,8 @@
             "on",
             "on",
             "on",
-            "on",
-            "on",
+            "off",
+            "off",
             "on",
             "on",
             "on",
@@ -345,7 +345,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-19T16:47:16.434Z"
+        "OE_OUTAGE_DATA": "2026-12-19T22:02:40.972Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -366,13 +366,17 @@
       "feedback_url": null,
       "queues": {
         "ДТЕК 1.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
+          "2026-12-20": [
             "off",
             "off",
             "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "off",
             "off",
             "off",
@@ -380,21 +384,24 @@
             "possible",
             "on",
             "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
             "on",
             "on",
             "on",
-            "on"
+            "on",
+            "off",
+            "off",
+            "off"
           ]
         },
         "ДТЕК 10.1": {
-          "2026-12-19": [
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "off",
             "off",
             "off",
@@ -405,24 +412,24 @@
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
+            "possible",
             "off",
             "off",
             "off",
             "possible",
             "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off"
+            "on"
           ]
         },
         "ДТЕК 11.1": {
-          "2026-12-19": [
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "off",
             "off",
             "off",
@@ -433,28 +440,18 @@
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
+            "possible",
             "off",
             "off",
             "off",
             "possible",
             "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off"
+            "on"
           ]
         },
         "ДТЕК 12.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
-            "possible",
+          "2026-12-20": [
+            "on",
             "on",
             "on",
             "on",
@@ -474,15 +471,15 @@
             "possible",
             "off",
             "off",
-            "off"
+            "off",
+            "possible",
+            "on",
+            "on"
           ]
         },
         "ДТЕК 13.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "off",
-            "possible",
-            "on",
-            "possible",
             "off",
             "off",
             "off",
@@ -502,15 +499,15 @@
             "off",
             "on",
             "on",
-            "on"
+            "on",
+            "off",
+            "off",
+            "off"
           ]
         },
         "ДТЕК 14.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "off",
-            "possible",
-            "on",
-            "possible",
             "off",
             "off",
             "off",
@@ -529,44 +526,44 @@
             "off",
             "off",
             "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off"
+          ]
+        },
+        "ДТЕК 15.1": {
+          "2026-12-20": [
+            "possible",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible",
             "on",
             "on"
           ]
         },
-        "ДТЕК 15.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off"
-          ]
-        },
         "ДТЕК 16.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
-            "off",
+          "2026-12-20": [
+            "possible",
             "on",
             "on",
             "possible",
@@ -586,14 +583,14 @@
             "off",
             "off",
             "off",
-            "off"
+            "off",
+            "possible",
+            "on",
+            "on"
           ]
         },
         "ДТЕК 17.1": {
-          "2026-12-19": [
-            "on",
-            "off",
-            "off",
+          "2026-12-20": [
             "off",
             "off",
             "off",
@@ -612,16 +609,16 @@
             "on",
             "on",
             "possible",
+            "off",
+            "off",
+            "off",
             "off",
             "off",
             "off"
           ]
         },
         "ДТЕК 18.1": {
-          "2026-12-19": [
-            "on",
-            "off",
-            "off",
+          "2026-12-20": [
             "off",
             "off",
             "off",
@@ -640,19 +637,26 @@
             "on",
             "on",
             "possible",
+            "off",
+            "off",
+            "off",
             "off",
             "off",
             "off"
           ]
         },
         "ДТЕК 2.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
+          "2026-12-20": [
             "off",
             "off",
             "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "off",
             "off",
             "off",
@@ -660,52 +664,17 @@
             "possible",
             "on",
             "on",
-            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
             "off",
             "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
+            "off"
           ]
         },
         "ДТЕК 3.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on"
-          ]
-        },
-        "ДТЕК 4.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
+          "2026-12-20": [
             "off",
             "off",
             "off",
@@ -716,7 +685,7 @@
             "on",
             "on",
             "on",
-            "possible",
+            "off",
             "off",
             "off",
             "off",
@@ -726,42 +695,42 @@
             "off",
             "on",
             "on",
-            "on"
-          ]
-        },
-        "ДТЕК 5.1": {
-          "2026-12-19": [
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
             "off",
             "off",
             "off"
           ]
         },
-        "ДТЕК 6.1": {
-          "2026-12-19": [
+        "ДТЕК 4.1": {
+          "2026-12-20": [
             "on",
             "on",
             "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off"
+          ]
+        },
+        "ДТЕК 5.1": {
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -769,10 +738,10 @@
             "off",
             "off",
             "off",
-            "off",
-            "off",
-            "off",
-            "off",
+            "possible",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -780,16 +749,44 @@
             "off",
             "off",
             "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on"
+          ]
+        },
+        "ДТЕК 6.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on"
           ]
         },
         "ДТЕК 7.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -797,10 +794,10 @@
             "off",
             "off",
             "off",
-            "off",
-            "off",
-            "off",
-            "off",
+            "possible",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -808,27 +805,27 @@
             "off",
             "off",
             "off",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on"
           ]
         },
         "ДТЕК 8.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
             "on",
             "on",
             "on",
+            "off",
             "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -838,42 +835,42 @@
             "off",
             "off",
             "off",
-            "off"
+            "possible",
+            "on",
+            "on",
+            "on"
           ]
         },
         "ДТЕК 9.1": {
-          "2026-12-19": [
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
             "off",
             "off",
             "off",
             "possible",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
             "possible",
             "off",
             "off",
-            "off"
+            "off",
+            "possible",
+            "on",
+            "on"
           ]
         },
         "ЦЕК 1.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
+          "2026-12-20": [
             "off",
             "off",
             "off",
@@ -894,14 +891,14 @@
             "possible",
             "on",
             "on",
-            "on"
+            "on",
+            "off",
+            "off",
+            "off"
           ]
         },
         "ЦЕК 1.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
+          "2026-12-20": [
             "off",
             "off",
             "off",
@@ -922,14 +919,14 @@
             "possible",
             "on",
             "on",
-            "on"
+            "on",
+            "off",
+            "off",
+            "off"
           ]
         },
         "ЦЕК 2.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
+          "2026-12-20": [
             "off",
             "off",
             "off",
@@ -950,14 +947,14 @@
             "possible",
             "on",
             "on",
-            "on"
+            "on",
+            "off",
+            "off",
+            "off"
           ]
         },
         "ЦЕК 2.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
+          "2026-12-20": [
             "off",
             "off",
             "off",
@@ -976,44 +973,44 @@
             "off",
             "off",
             "possible",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off"
+          ]
+        },
+        "ЦЕК 3.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
             "on",
             "on",
             "on"
           ]
         },
-        "ЦЕК 3.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off"
-          ]
-        },
         "ЦЕК 3.2": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -1034,14 +1031,14 @@
             "off",
             "off",
             "off",
-            "off"
+            "off",
+            "on",
+            "on",
+            "on"
           ]
         },
         "ЦЕК 4.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -1062,14 +1059,14 @@
             "off",
             "off",
             "off",
-            "off"
+            "off",
+            "on",
+            "on",
+            "on"
           ]
         },
         "ЦЕК 4.2": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -1090,14 +1087,14 @@
             "off",
             "off",
             "off",
-            "off"
+            "off",
+            "on",
+            "on",
+            "on"
           ]
         },
         "ЦЕК 5.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
+          "2026-12-20": [
             "off",
             "off",
             "off",
@@ -1116,16 +1113,16 @@
             "on",
             "on",
             "possible",
+            "off",
+            "off",
+            "off",
             "off",
             "off",
             "off"
           ]
         },
         "ЦЕК 5.2": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
+          "2026-12-20": [
             "off",
             "off",
             "off",
@@ -1144,16 +1141,16 @@
             "on",
             "on",
             "possible",
+            "off",
+            "off",
+            "off",
             "off",
             "off",
             "off"
           ]
         },
         "ЦЕК 6.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
+          "2026-12-20": [
             "off",
             "off",
             "off",
@@ -1172,16 +1169,16 @@
             "on",
             "on",
             "possible",
+            "off",
+            "off",
+            "off",
             "off",
             "off",
             "off"
           ]
         },
         "ЦЕК 6.2": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
+          "2026-12-20": [
             "off",
             "off",
             "off",
@@ -1200,6 +1197,9 @@
             "on",
             "on",
             "possible",
+            "off",
+            "off",
+            "off",
             "off",
             "off",
             "off"
@@ -1212,8 +1212,8 @@
         "YASNO · ЦЕК": "ok"
       },
       "source_times": {
-        "YASNO · ДТЕК": "2026-12-18T20:30:03+00:00",
-        "YASNO · ЦЕК": "2026-12-18T20:45:14+00:00"
+        "YASNO · ДТЕК": "2026-12-19T20:15:03+00:00",
+        "YASNO · ЦЕК": "2026-12-19T18:36:55+00:00"
       },
       "source_url": "https://yasno.com.ua/",
       "status": "ok"
@@ -1253,9 +1253,9 @@
             "on"
           ],
           "2026-12-20": [
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -1850,9 +1850,9 @@
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -1879,7 +1879,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-19T17:36:18.892Z"
+        "OE_OUTAGE_DATA": "2026-12-19T21:10:25.307Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -1888,7 +1888,7 @@
       "feedback_url": "https://t.me/OUTAGE_CHAT",
       "queues": {
         "1.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -1916,7 +1916,7 @@
           ]
         },
         "1.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -1944,7 +1944,7 @@
           ]
         },
         "2.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -1972,7 +1972,7 @@
           ]
         },
         "2.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -2000,7 +2000,7 @@
           ]
         },
         "3.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -2028,7 +2028,7 @@
           ]
         },
         "3.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -2056,7 +2056,7 @@
           ]
         },
         "4.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -2084,7 +2084,7 @@
           ]
         },
         "4.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -2112,7 +2112,7 @@
           ]
         },
         "5.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -2140,7 +2140,7 @@
           ]
         },
         "5.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -2168,7 +2168,7 @@
           ]
         },
         "6.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -2196,7 +2196,7 @@
           ]
         },
         "6.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -2229,7 +2229,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-19T18:17:29.720Z"
+        "OE_OUTAGE_DATA": "2026-12-19T22:03:07.071Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -2238,17 +2238,17 @@
       "feedback_url": "https://t.me/OUTAGE_CHAT",
       "queues": {
         "1.1": {
-          "2026-12-19": [
+          "2026-12-20": [
+            "on",
+            "on",
+            "off",
+            "off",
+            "possible",
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
+            "possible",
+            "off",
             "off",
             "off",
             "off",
@@ -2256,17 +2256,21 @@
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
             "possible",
+            "off",
+            "off",
             "possible",
+            "on",
+            "on",
             "on"
           ]
         },
         "1.2": {
-          "2026-12-19": [
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2280,52 +2284,50 @@
             "off",
             "off",
             "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
             "off",
-            "off"
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on"
           ]
         },
         "2.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
             "on",
             "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible",
             "on",
             "on",
             "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible",
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible"
+            "on"
           ]
         },
         "2.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
-            "on",
+            "off",
+            "off",
+            "possible",
             "on",
             "on",
             "on",
@@ -2333,33 +2335,31 @@
             "off",
             "off",
             "off",
+            "off",
             "possible",
             "on",
             "on",
             "on",
+            "possible",
+            "off",
+            "off",
+            "possible",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible"
+            "on"
           ]
         },
         "3.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
             "on",
             "on",
             "on",
@@ -2378,7 +2378,11 @@
           ]
         },
         "3.2": {
-          "2026-12-19": [
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2392,21 +2396,17 @@
             "off",
             "off",
             "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
             "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
             "off"
           ]
         },
         "4.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -2420,35 +2420,23 @@
             "off",
             "off",
             "off",
-            "possible",
+            "off",
+            "off",
             "on",
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "possible",
+            "off",
+            "off",
+            "off",
             "off",
             "off"
           ]
         },
         "4.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "possible",
             "on",
             "on",
             "on",
@@ -2458,21 +2446,33 @@
             "on",
             "possible",
             "off",
-            "off"
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible"
           ]
         },
         "5.1": {
-          "2026-12-19": [
+          "2026-12-20": [
+            "on",
+            "on",
+            "off",
+            "off",
+            "possible",
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
+            "possible",
+            "off",
             "off",
             "off",
             "off",
@@ -2480,17 +2480,17 @@
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
             "possible",
+            "off",
+            "off",
+            "off",
+            "off",
             "possible",
             "on"
           ]
         },
         "5.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -2500,43 +2500,43 @@
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
+            "possible",
             "off",
             "off",
             "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
             "off",
-            "off"
+            "possible",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible"
           ]
         },
         "6.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
             "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
             "on",
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
             "on",
             "on",
             "on",
@@ -2546,31 +2546,31 @@
           ]
         },
         "6.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "possible",
             "off",
             "off",
             "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
             "off",
             "off",
-            "possible",
             "on",
             "on",
             "on",
             "on",
-            "possible"
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off"
           ]
         }
       },
@@ -2579,7 +2579,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-19T17:21:12.867Z"
+        "OE_OUTAGE_DATA": "2026-12-19T22:01:43.520Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -2600,32 +2600,6 @@
       "feedback_url": "https://t.me/OUTAGE_CHAT",
       "queues": {
         "1.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -2654,32 +2628,6 @@
           ]
         },
         "1.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -2708,32 +2656,6 @@
           ]
         },
         "2.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -2762,32 +2684,6 @@
           ]
         },
         "2.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -2816,32 +2712,6 @@
           ]
         },
         "3.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -2870,32 +2740,6 @@
           ]
         },
         "3.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -2924,32 +2768,6 @@
           ]
         },
         "4.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -2978,32 +2796,6 @@
           ]
         },
         "4.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -3032,32 +2824,6 @@
           ]
         },
         "5.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -3086,32 +2852,6 @@
           ]
         },
         "5.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -3140,32 +2880,6 @@
           ]
         },
         "6.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -3194,32 +2908,6 @@
           ]
         },
         "6.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -3253,7 +2941,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-19T17:36:40.255Z"
+        "OE_OUTAGE_DATA": "2026-12-19T22:02:09.771Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -3270,37 +2958,11 @@
       "feedback_url": "https://t.me/OUTAGE_CHAT",
       "queues": {
         "1.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
-            "off",
-            "off",
-            "possible",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -3324,38 +2986,12 @@
           ]
         },
         "1.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
-            "off",
-            "off",
-            "possible",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -3378,38 +3014,12 @@
           ]
         },
         "2.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "possible",
-            "on",
-            "possible",
-            "on",
-            "on",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
             "on",
-            "off",
-            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -3432,39 +3042,13 @@
           ]
         },
         "2.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "possible",
-            "on",
-            "off",
-            "possible",
-            "on",
-            "possible",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
             "on",
-            "possible",
-            "off",
-            "possible",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -3486,39 +3070,13 @@
           ]
         },
         "3.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "possible",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
             "on",
             "on",
-            "off",
-            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -3540,39 +3098,13 @@
           ]
         },
         "3.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "possible",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
             "on",
             "on",
-            "possible",
-            "off",
+            "on",
+            "on",
             "possible",
             "on",
             "on",
@@ -3594,39 +3126,13 @@
           ]
         },
         "4.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
             "on",
             "on",
             "on",
-            "off",
+            "on",
             "off",
             "possible",
             "on",
@@ -3648,39 +3154,13 @@
           ]
         },
         "4.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
-            "possible",
             "on",
             "on",
             "on",
             "on",
-            "possible",
+            "on",
+            "on",
             "off",
             "possible",
             "on",
@@ -3702,34 +3182,8 @@
           ]
         },
         "5.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
-            "possible",
+            "on",
             "on",
             "on",
             "on",
@@ -3756,35 +3210,9 @@
           ]
         },
         "5.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
-            "off",
-            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -3810,36 +3238,10 @@
           ]
         },
         "6.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
-            "off",
-            "off",
-            "possible",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -3864,37 +3266,11 @@
           ]
         },
         "6.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
-            "possible",
-            "off",
-            "off",
-            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -3923,7 +3299,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-19T17:21:24.095Z"
+        "OE_OUTAGE_DATA": "2026-12-19T22:01:58.504Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -3932,32 +3308,6 @@
       "feedback_url": "https://t.me/OUTAGE_CHAT",
       "queues": {
         "1.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -3986,32 +3336,6 @@
           ]
         },
         "1.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -4040,32 +3364,6 @@
           ]
         },
         "2.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -4094,32 +3392,6 @@
           ]
         },
         "2.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -4148,32 +3420,6 @@
           ]
         },
         "3.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -4202,32 +3448,6 @@
           ]
         },
         "3.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -4256,32 +3476,6 @@
           ]
         },
         "4.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -4310,32 +3504,6 @@
           ]
         },
         "4.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -4364,32 +3532,6 @@
           ]
         },
         "5.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -4418,32 +3560,6 @@
           ]
         },
         "5.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -4472,32 +3588,6 @@
           ]
         },
         "6.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -4526,32 +3616,6 @@
           ]
         },
         "6.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -4585,7 +3649,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-19T17:41:38.647Z"
+        "OE_OUTAGE_DATA": "2026-12-19T22:02:13.272Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -4598,7 +3662,7 @@
       "feedback_url": "https://t.me/OUTAGE_CHAT",
       "queues": {
         "1.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -4616,17 +3680,17 @@
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
+            "possible",
+            "off",
+            "off",
+            "possible",
             "on",
             "on",
             "on"
           ]
         },
         "1.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -4640,10 +3704,10 @@
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
+            "possible",
+            "off",
+            "off",
+            "possible",
             "on",
             "on",
             "on",
@@ -4654,7 +3718,7 @@
           ]
         },
         "2.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -4682,7 +3746,7 @@
           ]
         },
         "2.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -4710,7 +3774,7 @@
           ]
         },
         "3.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -4738,7 +3802,7 @@
           ]
         },
         "3.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -4754,10 +3818,10 @@
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
+            "possible",
+            "off",
+            "off",
+            "possible",
             "on",
             "on",
             "on",
@@ -4766,7 +3830,7 @@
           ]
         },
         "4.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -4782,10 +3846,10 @@
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
+            "possible",
+            "off",
+            "off",
+            "possible",
             "on",
             "on",
             "on",
@@ -4794,7 +3858,7 @@
           ]
         },
         "4.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -4822,7 +3886,7 @@
           ]
         },
         "5.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -4838,8 +3902,8 @@
             "on",
             "on",
             "on",
-            "possible",
-            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -4850,7 +3914,7 @@
           ]
         },
         "5.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -4868,17 +3932,17 @@
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
+            "possible",
+            "off",
+            "off",
+            "possible",
             "on",
             "on",
             "on"
           ]
         },
         "6.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -4892,10 +3956,10 @@
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
+            "possible",
+            "off",
+            "off",
+            "possible",
             "on",
             "on",
             "on",
@@ -4906,7 +3970,7 @@
           ]
         },
         "6.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -4939,7 +4003,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-19T17:51:18.551Z"
+        "OE_OUTAGE_DATA": "2026-12-19T22:01:24.138Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -4948,32 +4012,6 @@
       "feedback_url": "https://t.me/OUTAGE_CHAT",
       "queues": {
         "1.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -5002,32 +4040,6 @@
           ]
         },
         "1.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -5056,32 +4068,6 @@
           ]
         },
         "2.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -5110,32 +4096,6 @@
           ]
         },
         "2.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -5164,32 +4124,6 @@
           ]
         },
         "3.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -5218,32 +4152,6 @@
           ]
         },
         "3.2": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -5272,32 +4180,6 @@
           ]
         },
         "4.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -5326,32 +4208,6 @@
           ]
         },
         "4.2": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "off",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -5380,32 +4236,6 @@
           ]
         },
         "5.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "possible",
             "off",
@@ -5434,32 +4264,6 @@
           ]
         },
         "5.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on"
-          ],
           "2026-12-20": [
             "possible",
             "off",
@@ -5488,32 +4292,6 @@
           ]
         },
         "6.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "on",
-            "off",
-            "off",
-            "off"
-          ],
           "2026-12-20": [
             "on",
             "on",
@@ -5542,32 +4320,6 @@
           ]
         },
         "6.2": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "on",
-            "off",
-            "off",
-            "off"
-          ],
           "2026-12-20": [
             "possible",
             "off",
@@ -5601,7 +4353,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-19T18:12:12.914Z"
+        "OE_OUTAGE_DATA": "2026-12-19T22:01:49.179Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -5614,7 +4366,7 @@
       "feedback_url": "https://t.me/OUTAGE_CHAT",
       "queues": {
         "1.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -5642,7 +4394,7 @@
           ]
         },
         "1.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -5670,7 +4422,7 @@
           ]
         },
         "2.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -5698,7 +4450,7 @@
           ]
         },
         "2.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -5726,7 +4478,7 @@
           ]
         },
         "3.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -5754,7 +4506,7 @@
           ]
         },
         "3.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -5782,7 +4534,7 @@
           ]
         },
         "4.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -5810,7 +4562,7 @@
           ]
         },
         "4.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -5838,7 +4590,7 @@
           ]
         },
         "5.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -5866,7 +4618,7 @@
           ]
         },
         "5.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -5894,7 +4646,7 @@
           ]
         },
         "6.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -5922,7 +4674,7 @@
           ]
         },
         "6.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -5955,7 +4707,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-19T18:15:21.469Z"
+        "OE_OUTAGE_DATA": "2026-12-19T22:02:23.854Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -5989,6 +4741,32 @@
             "on",
             "off",
             "off"
+          ],
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on"
           ]
         },
         "1.2": {
@@ -6017,6 +4795,32 @@
             "on",
             "on",
             "off"
+          ],
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on"
           ]
         },
         "2.1": {
@@ -6041,6 +4845,32 @@
             "off",
             "off",
             "off",
+            "on",
+            "on",
+            "off",
+            "off"
+          ],
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
             "on",
             "on",
             "off",
@@ -6073,6 +4903,32 @@
             "on",
             "on",
             "off"
+          ],
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off"
           ]
         },
         "3.1": {
@@ -6098,6 +4954,32 @@
             "off",
             "off",
             "off",
+            "on",
+            "on",
+            "on"
+          ],
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
             "on",
             "on",
             "on"
@@ -6129,6 +5011,32 @@
             "off",
             "on",
             "on"
+          ],
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on"
           ]
         },
         "4.1": {
@@ -6155,6 +5063,32 @@
             "off",
             "off",
             "off",
+            "on",
+            "on"
+          ],
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on"
           ]
@@ -6185,6 +5119,32 @@
             "off",
             "on",
             "on"
+          ],
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on"
           ]
         },
         "5.1": {
@@ -6212,6 +5172,32 @@
             "on",
             "off",
             "off",
+            "on"
+          ],
+          "2026-12-20": [
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
             "on"
           ]
         },
@@ -6241,6 +5227,32 @@
             "on",
             "off",
             "off"
+          ],
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on"
           ]
         },
         "6.1": {
@@ -6267,6 +5279,32 @@
             "on",
             "off",
             "off",
+            "on",
+            "on"
+          ],
+          "2026-12-20": [
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
             "on",
             "on"
           ]
@@ -6297,6 +5335,32 @@
             "off",
             "off",
             "on"
+          ],
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "on",
+            "on"
           ]
         }
       },
@@ -6305,7 +5369,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-18T22:03:25.441Z"
+        "OE_OUTAGE_DATA": "2026-12-19T18:27:25.754Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -6318,10 +5382,8 @@
       "feedback_url": "https://t.me/OUTAGE_CHAT",
       "queues": {
         "1.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
+          "2026-12-20": [
+            "on",
             "on",
             "on",
             "on",
@@ -6330,24 +5392,34 @@
             "off",
             "off",
             "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "off",
             "off",
             "off",
             "off",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
             "on",
             "on"
           ]
         },
         "1.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
             "on",
             "on",
             "on",
@@ -6359,36 +5431,22 @@
             "off",
             "off",
             "off",
-            "off",
-            "off",
-            "off",
             "on",
             "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
             "on",
             "on"
           ]
         },
         "2.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
             "on",
             "on",
             "on",
-            "off",
-            "off",
             "on",
             "on",
-            "on",
-            "on",
-            "off",
-            "off",
             "off",
             "off",
             "off",
@@ -6397,27 +5455,27 @@
             "on",
             "on",
             "on",
-            "off",
-            "off"
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on"
           ]
         },
         "2.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
             "on",
             "on",
             "on",
-            "off",
-            "off",
             "on",
             "on",
             "on",
-            "on",
-            "off",
-            "off",
-            "off",
             "off",
             "off",
             "off",
@@ -6425,68 +5483,74 @@
             "on",
             "on",
             "on",
-            "off",
-            "off"
-          ]
-        },
-        "3.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
             "on",
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off"
-          ]
-        },
-        "3.2": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
             "off",
             "off",
             "on",
             "on"
           ]
         },
+        "3.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on"
+          ]
+        },
+        "3.2": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on"
+          ]
+        },
         "4.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -6495,18 +5559,18 @@
             "on",
             "on",
             "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
             "off",
             "off",
             "off",
-            "off",
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
             "on",
             "on",
             "on",
@@ -6514,7 +5578,13 @@
           ]
         },
         "4.2": {
-          "2026-12-19": [
+          "2026-12-20": [
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
             "on",
             "on",
             "on",
@@ -6525,16 +5595,10 @@
             "on",
             "off",
             "off",
-            "off",
-            "off",
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
             "on",
             "on",
             "on",
@@ -6542,16 +5606,10 @@
           ]
         },
         "5.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
+          "2026-12-20": [
             "off",
             "off",
-            "off",
-            "off",
-            "off",
-            "on",
+            "possible",
             "on",
             "on",
             "on",
@@ -6565,40 +5623,46 @@
             "on",
             "on",
             "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "off",
-            "off"
+            "off",
+            "off",
+            "on"
           ]
         },
         "5.2": {
-          "2026-12-19": [
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
             "off",
             "off",
             "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off"
+            "on"
           ]
         },
         "6.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -6607,26 +5671,26 @@
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "possible",
             "off",
             "off",
             "off",
             "on",
-            "on"
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off"
           ]
         },
         "6.2": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
@@ -6635,22 +5699,22 @@
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "possible",
             "off",
             "off",
             "off",
             "on",
-            "on"
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off"
           ]
         }
       },
@@ -6659,7 +5723,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-18T22:04:43.902Z"
+        "OE_OUTAGE_DATA": "2026-12-19T22:02:53.341Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -6668,35 +5732,130 @@
       "feedback_url": null,
       "queues": {
         "1.1": {
-          "2026-12-19": [
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
+          "2026-12-20": [
             "on",
             "on",
             "on",
             "on",
             "on",
+            "on",
+            "on",
+            "on",
+            "possible",
             "off",
             "off",
             "off",
             "off",
-            "off",
-            "off",
-            "off",
+            "possible",
             "on",
             "on",
             "on",
             "on",
+            "on",
             "off",
             "off",
-            "off"
+            "off",
+            "off",
+            "on"
           ]
         },
         "10.1": {
-          "2026-12-19": [
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on"
+          ]
+        },
+        "11.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on"
+          ]
+        },
+        "12.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on"
+          ]
+        },
+        "13.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
             "off",
             "off",
             "possible",
@@ -6709,148 +5868,49 @@
             "off",
             "off",
             "off",
+            "on"
+          ]
+        },
+        "14.1": {
+          "2026-12-20": [
             "off",
             "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
             "on",
             "on",
             "on",
             "possible",
-            "off",
-            "off",
             "off",
             "off",
             "off",
             "possible"
           ]
         },
-        "11.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off"
-          ]
-        },
-        "12.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off"
-          ]
-        },
-        "13.1": {
-          "2026-12-19": [
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off"
-          ]
-        },
-        "14.1": {
-          "2026-12-19": [
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off"
-          ]
-        },
         "15.1": {
-          "2026-12-19": [
-            "on",
-            "on",
+          "2026-12-20": [
+            "off",
+            "off",
             "possible",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
             "on",
             "on",
             "on",
             "on",
             "possible",
-            "off",
-            "off",
             "off",
             "off",
             "off",
@@ -6860,15 +5920,15 @@
             "on",
             "on",
             "on",
+            "on",
+            "off",
+            "off",
+            "off",
             "off"
           ]
         },
         "16.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "possible",
+          "2026-12-20": [
             "off",
             "off",
             "off",
@@ -6877,13 +5937,73 @@
             "on",
             "on",
             "on",
+            "on",
+            "on",
             "off",
             "off",
             "off",
             "off",
             "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
             "off",
             "off",
+            "off"
+          ]
+        },
+        "17.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off"
+          ]
+        },
+        "18.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -6891,132 +6011,66 @@
             "possible"
           ]
         },
-        "17.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on"
-          ]
-        },
-        "18.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on"
-          ]
-        },
         "19.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
             "possible",
+            "off",
+            "off",
+            "off",
             "on",
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
             "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
             "on",
             "on"
           ]
         },
         "2.1": {
-          "2026-12-19": [
-            "on",
-            "possible",
+          "2026-12-20": [
             "off",
             "off",
-            "off",
-            "possible",
             "on",
             "on",
             "on",
             "on",
-            "possible",
+            "on",
+            "on",
+            "on",
             "off",
             "off",
             "off",
             "off",
             "off",
-            "off",
-            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
             "possible",
             "off",
-            "off"
+            "off",
+            "off",
+            "possible"
           ]
         },
         "20.1": {
-          "2026-12-19": [
-            "off",
+          "2026-12-20": [
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
             "on",
             "on",
             "on",
@@ -7024,15 +6078,149 @@
             "off",
             "off",
             "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "off",
             "off",
             "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
             "on",
             "on"
           ]
         },
         "21.1": {
-          "2026-12-19": [
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on"
+          ]
+        },
+        "22.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on"
+          ]
+        },
+        "23.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on"
+          ]
+        },
+        "24.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on"
+          ]
+        },
+        "25.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
             "off",
             "possible",
             "on",
@@ -7040,18 +6228,6 @@
             "on",
             "on",
             "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
             "off",
             "off",
             "off",
@@ -7059,162 +6235,46 @@
             "on"
           ]
         },
-        "22.1": {
-          "2026-12-19": [
+        "26.1": {
+          "2026-12-20": [
             "off",
             "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
             "off",
             "off",
             "off",
             "possible"
           ]
         },
-        "23.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off"
-          ]
-        },
-        "24.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off"
-          ]
-        },
-        "25.1": {
-          "2026-12-19": [
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off"
-          ]
-        },
-        "26.1": {
-          "2026-12-19": [
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off"
-          ]
-        },
         "27.1": {
-          "2026-12-19": [
-            "on",
-            "on",
+          "2026-12-20": [
+            "off",
+            "off",
             "possible",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
             "on",
             "on",
             "on",
             "on",
             "possible",
-            "off",
-            "off",
             "off",
             "off",
             "off",
@@ -7224,15 +6284,15 @@
             "on",
             "on",
             "on",
+            "on",
+            "off",
+            "off",
+            "off",
             "off"
           ]
         },
         "28.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "possible",
+          "2026-12-20": [
             "off",
             "off",
             "off",
@@ -7241,8 +6301,8 @@
             "on",
             "on",
             "on",
-            "off",
-            "off",
+            "on",
+            "on",
             "off",
             "off",
             "off",
@@ -7252,17 +6312,17 @@
             "on",
             "on",
             "on",
-            "possible"
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off"
           ]
         },
         "29.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "off",
             "off",
             "off",
             "off",
@@ -7270,8 +6330,8 @@
             "on",
             "on",
             "on",
-            "possible",
-            "off",
+            "on",
+            "on",
             "off",
             "off",
             "off",
@@ -7280,30 +6340,6 @@
             "on",
             "on",
             "on",
-            "on"
-          ]
-        },
-        "3.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
             "on",
             "on",
             "on",
@@ -7311,8 +6347,12 @@
             "off"
           ]
         },
-        "30.1": {
-          "2026-12-19": [
+        "3.1": {
+          "2026-12-20": [
+            "off",
+            "off",
+            "possible",
+            "on",
             "on",
             "on",
             "on",
@@ -7323,64 +6363,78 @@
             "off",
             "off",
             "off",
+            "possible",
             "on",
             "on",
             "on",
             "on",
+            "on",
             "off",
             "off",
             "off",
-            "off",
+            "off"
+          ]
+        },
+        "30.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "possible",
             "off",
             "off",
             "off",
             "on",
             "on",
-            "on"
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible"
           ]
         },
         "31.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
             "possible",
+            "off",
+            "off",
+            "off",
             "on",
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
             "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
             "on",
             "on"
           ]
         },
         "32.1": {
-          "2026-12-19": [
-            "off",
+          "2026-12-20": [
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
             "on",
             "on",
             "on",
@@ -7388,43 +6442,148 @@
             "off",
             "off",
             "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "off",
             "off",
             "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
             "on",
             "on"
           ]
         },
         "33.1": {
-          "2026-12-19": [
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
             "off",
             "possible",
             "on",
             "on",
             "on",
             "on",
-            "on",
             "possible",
             "off",
             "off",
             "off",
             "off",
             "off",
-            "possible",
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
             "on"
           ]
         },
         "34.1": {
-          "2026-12-19": [
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on"
+          ]
+        },
+        "35.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on"
+          ]
+        },
+        "36.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on"
+          ]
+        },
+        "37.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
             "off",
             "off",
             "possible",
@@ -7437,148 +6596,49 @@
             "off",
             "off",
             "off",
+            "on"
+          ]
+        },
+        "38.1": {
+          "2026-12-20": [
             "off",
             "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
             "on",
             "on",
             "on",
             "possible",
-            "off",
-            "off",
             "off",
             "off",
             "off",
             "possible"
           ]
         },
-        "35.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off"
-          ]
-        },
-        "36.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off"
-          ]
-        },
-        "37.1": {
-          "2026-12-19": [
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off"
-          ]
-        },
-        "38.1": {
-          "2026-12-19": [
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off"
-          ]
-        },
         "39.1": {
-          "2026-12-19": [
-            "on",
-            "on",
+          "2026-12-20": [
+            "off",
+            "off",
             "possible",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
             "on",
             "on",
             "on",
             "on",
             "possible",
-            "off",
-            "off",
             "off",
             "off",
             "off",
@@ -7588,15 +6648,15 @@
             "on",
             "on",
             "on",
+            "on",
+            "off",
+            "off",
+            "off",
             "off"
           ]
         },
         "4.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "possible",
+          "2026-12-20": [
             "off",
             "off",
             "off",
@@ -7605,8 +6665,8 @@
             "on",
             "on",
             "on",
-            "off",
-            "off",
+            "on",
+            "on",
             "off",
             "off",
             "off",
@@ -7616,15 +6676,15 @@
             "on",
             "on",
             "on",
-            "possible"
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off"
           ]
         },
         "40.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "possible",
+          "2026-12-20": [
             "off",
             "off",
             "off",
@@ -7633,13 +6693,73 @@
             "on",
             "on",
             "on",
+            "on",
+            "on",
             "off",
             "off",
             "off",
             "off",
             "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
             "off",
             "off",
+            "off"
+          ]
+        },
+        "41.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off"
+          ]
+        },
+        "42.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -7647,104 +6767,38 @@
             "possible"
           ]
         },
-        "41.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on"
-          ]
-        },
-        "42.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on"
-          ]
-        },
         "43.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
             "possible",
+            "off",
+            "off",
+            "off",
             "on",
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
             "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
             "on",
             "on"
           ]
         },
         "44.1": {
-          "2026-12-19": [
-            "off",
+          "2026-12-20": [
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
             "on",
             "on",
             "on",
@@ -7752,43 +6806,168 @@
             "off",
             "off",
             "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "off",
             "off",
             "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
             "on",
             "on"
           ]
         },
         "45.1": {
-          "2026-12-19": [
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
             "off",
             "possible",
             "on",
             "on",
             "on",
             "on",
-            "on",
             "possible",
             "off",
             "off",
             "off",
             "off",
             "off",
-            "possible",
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
             "on"
           ]
         },
         "46.1": {
-          "2026-12-19": [
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on"
+          ]
+        },
+        "47.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on"
+          ]
+        },
+        "48.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on"
+          ]
+        },
+        "49.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on"
+          ]
+        },
+        "5.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "off",
             "off",
             "off",
             "possible",
@@ -7802,175 +6981,56 @@
             "off",
             "off",
             "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off"
+          ]
+        },
+        "50.1": {
+          "2026-12-20": [
             "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
             "on",
             "on",
             "on",
             "possible",
-            "off",
-            "off",
             "off",
             "off",
             "off",
             "possible"
           ]
         },
-        "47.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off"
-          ]
-        },
-        "48.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off"
-          ]
-        },
-        "49.1": {
-          "2026-12-19": [
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off"
-          ]
-        },
-        "5.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on"
-          ]
-        },
-        "50.1": {
-          "2026-12-19": [
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off"
-          ]
-        },
         "51.1": {
-          "2026-12-19": [
-            "on",
-            "on",
+          "2026-12-20": [
+            "off",
+            "off",
             "possible",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
             "on",
             "on",
             "on",
             "on",
             "possible",
-            "off",
-            "off",
             "off",
             "off",
             "off",
@@ -7980,15 +7040,15 @@
             "on",
             "on",
             "on",
+            "on",
+            "off",
+            "off",
+            "off",
             "off"
           ]
         },
         "52.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "possible",
+          "2026-12-20": [
             "off",
             "off",
             "off",
@@ -7997,13 +7057,73 @@
             "on",
             "on",
             "on",
+            "on",
+            "on",
             "off",
             "off",
             "off",
             "off",
             "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
             "off",
             "off",
+            "off"
+          ]
+        },
+        "53.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off"
+          ]
+        },
+        "54.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -8011,104 +7131,38 @@
             "possible"
           ]
         },
-        "53.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on"
-          ]
-        },
-        "54.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on"
-          ]
-        },
         "55.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
             "possible",
+            "off",
+            "off",
+            "off",
             "on",
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
             "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
             "on",
             "on"
           ]
         },
         "56.1": {
-          "2026-12-19": [
-            "off",
+          "2026-12-20": [
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
             "on",
             "on",
             "on",
@@ -8116,57 +7170,56 @@
             "off",
             "off",
             "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "off",
             "off",
             "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
             "on",
             "on"
           ]
         },
         "57.1": {
-          "2026-12-19": [
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
             "off",
             "possible",
             "on",
             "on",
             "on",
             "on",
-            "on",
             "possible",
             "off",
             "off",
             "off",
             "off",
             "off",
-            "possible",
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
             "on"
           ]
         },
         "58.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "possible",
+          "2026-12-20": [
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
             "on",
             "on",
             "on",
@@ -8174,13 +7227,32 @@
             "off",
             "off",
             "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "off",
             "off",
-            "possible"
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on"
           ]
         },
         "59.1": {
-          "2026-12-19": [
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
             "off",
             "off",
             "off",
@@ -8194,53 +7266,43 @@
             "off",
             "off",
             "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
             "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off"
-          ]
-        },
-        "6.1": {
-          "2026-12-19": [
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "on",
             "on",
             "on"
           ]
         },
+        "6.1": {
+          "2026-12-20": [
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible"
+          ]
+        },
         "60.1": {
-          "2026-12-19": [
-            "off",
-            "off",
-            "off",
-            "possible",
+          "2026-12-20": [
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -8250,61 +7312,53 @@
             "off",
             "off",
             "off",
-            "off",
-            "off",
             "possible",
             "on",
             "on",
             "on",
+            "on",
+            "possible",
             "off",
             "off",
             "off",
             "off",
-            "off"
+            "off",
+            "on",
+            "on"
           ]
         },
         "7.1": {
-          "2026-12-19": [
+          "2026-12-20": [
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
             "possible",
+            "off",
+            "off",
+            "off",
             "on",
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
             "possible",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "on",
+            "on",
+            "on",
             "on",
             "on"
           ]
         },
         "8.1": {
-          "2026-12-19": [
-            "off",
+          "2026-12-20": [
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
             "on",
             "on",
             "on",
@@ -8312,38 +7366,48 @@
             "off",
             "off",
             "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "off",
             "off",
             "off",
+            "off",
+            "off",
+            "possible",
+            "on",
+            "on",
             "on",
             "on"
           ]
         },
         "9.1": {
-          "2026-12-19": [
+          "2026-12-20": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
             "off",
             "possible",
             "on",
             "on",
             "on",
             "on",
-            "on",
             "possible",
             "off",
             "off",
             "off",
             "off",
             "off",
-            "possible",
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
             "on"
           ]
         }
@@ -8353,7 +7417,7 @@
         "YASNO": "ok"
       },
       "source_times": {
-        "YASNO": "2026-12-18T20:00:01+00:00"
+        "YASNO": "2026-12-19T18:45:01+00:00"
       },
       "source_url": "https://yasno.com.ua/",
       "status": "ok"
@@ -8364,5 +7428,5 @@
     }
   },
   "schema": 1,
-  "updated_at": "2026-12-19T18:24:32+00:00"
+  "updated_at": "2026-12-19T22:06:15+00:00"
 }
