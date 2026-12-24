@@ -1961,9 +1961,9 @@
             "on",
             "on",
             "on",
+            "on",
+            "on",
             "possible",
-            "off",
-            "off",
             "off",
             "off",
             "possible",
@@ -2155,11 +2155,11 @@
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2267,7 +2267,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-23T22:03:22.405Z"
+        "OE_OUTAGE_DATA": "2026-12-24T01:39:19.502Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -6664,5 +6664,5 @@
     }
   },
   "schema": 1,
-  "updated_at": "2026-12-23T22:54:34+00:00"
+  "updated_at": "2026-12-24T03:14:39+00:00"
 }
