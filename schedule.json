@@ -366,7 +366,7 @@
       "feedback_url": null,
       "queues": {
         "ДТЕК 1.1": {
-          "2026-12-25": [
+          "2026-12-26": [
             "on",
             "on",
             "on",
@@ -394,14 +394,14 @@
           ]
         },
         "ДТЕК 10.1": {
-          "2026-12-25": [
+          "2026-12-26": [
             "on",
             "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -422,7 +422,7 @@
           ]
         },
         "ДТЕК 11.1": {
-          "2026-12-25": [
+          "2026-12-26": [
             "on",
             "on",
             "on",
@@ -443,14 +443,14 @@
             "on",
             "on",
             "on",
-            "on",
+            "possible",
             "on",
             "on",
             "on"
           ]
         },
         "ДТЕК 12.1": {
-          "2026-12-25": [
+          "2026-12-26": [
             "on",
             "on",
             "on",
@@ -478,49 +478,49 @@
           ]
         },
         "ДТЕК 13.1": {
-          "2026-12-25": [
-            "off",
-            "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "off",
+          "2026-12-26": [
             "on",
             "on",
             "on",
             "on",
             "on",
             "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on"
           ]
         },
         "ДТЕК 14.1": {
-          "2026-12-25": [
-            "off",
-            "off",
-            "off",
+          "2026-12-26": [
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "possible",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -534,52 +534,52 @@
           ]
         },
         "ДТЕК 15.1": {
-          "2026-12-25": [
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
-            "on",
-            "off",
-            "off",
-            "off",
-            "possible",
+          "2026-12-26": [
             "on",
             "on",
             "on",
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off"
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on"
           ]
         },
         "ДТЕК 16.1": {
-          "2026-12-25": [
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
+          "2026-12-26": [
             "on",
             "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -590,17 +590,17 @@
           ]
         },
         "ДТЕК 17.1": {
-          "2026-12-25": [
+          "2026-12-26": [
             "on",
             "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -618,24 +618,24 @@
           ]
         },
         "ДТЕК 18.1": {
-          "2026-12-25": [
-            "on",
-            "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
+          "2026-12-26": [
             "on",
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -646,7 +646,7 @@
           ]
         },
         "ДТЕК 2.1": {
-          "2026-12-25": [
+          "2026-12-26": [
             "on",
             "on",
             "on",
@@ -674,7 +674,7 @@
           ]
         },
         "ДТЕК 3.1": {
-          "2026-12-25": [
+          "2026-12-26": [
             "on",
             "on",
             "on",
@@ -702,16 +702,16 @@
           ]
         },
         "ДТЕК 4.1": {
-          "2026-12-25": [
+          "2026-12-26": [
             "on",
             "on",
             "on",
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "possible",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -730,7 +730,7 @@
           ]
         },
         "ДТЕК 5.1": {
-          "2026-12-25": [
+          "2026-12-26": [
             "on",
             "on",
             "on",
@@ -758,35 +758,35 @@
           ]
         },
         "ДТЕК 6.1": {
-          "2026-12-25": [
+          "2026-12-26": [
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "possible",
             "off",
             "off",
-            "off",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on",
-            "on"
+            "off"
           ]
         },
         "ДТЕК 7.1": {
-          "2026-12-25": [
+          "2026-12-26": [
             "on",
             "on",
             "on",
@@ -807,14 +807,14 @@
             "on",
             "on",
             "on",
-            "on",
+            "off",
             "on",
             "on",
             "on"
           ]
         },
         "ДТЕК 8.1": {
-          "2026-12-25": [
+          "2026-12-26": [
             "on",
             "on",
             "on",
@@ -835,14 +835,14 @@
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on"
+            "off",
+            "off",
+            "off",
+            "off"
           ]
         },
         "ДТЕК 9.1": {
-          "2026-12-25": [
+          "2026-12-26": [
             "on",
             "on",
             "on",
@@ -1208,15 +1208,15 @@
       },
       "source": "YASNO · ДТЕК / YASNO · ЦЕК",
       "source_status": {
-        "YASNO · ДТЕК": "stale",
+        "YASNO · ДТЕК": "ok",
         "YASNO · ЦЕК": "ok"
       },
       "source_times": {
-        "YASNO · ДТЕК": "2026-12-25T14:45:03+00:00",
+        "YASNO · ДТЕК": "2026-12-26T12:00:01+00:00",
         "YASNO · ЦЕК": "2026-12-26T04:46:03+00:00"
       },
       "source_url": "https://yasno.com.ua/",
-      "status": "stale"
+      "status": "ok"
     },
     "Донецька": {
       "queues": {},
@@ -1242,9 +1242,9 @@
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "possible",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -1270,9 +1270,9 @@
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "possible",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -1567,7 +1567,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-25T22:02:49.832Z"
+        "OE_OUTAGE_DATA": "2026-12-26T12:37:57.087Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -1963,11 +1963,11 @@
             "on",
             "on",
             "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2107,11 +2107,11 @@
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2135,11 +2135,11 @@
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2159,11 +2159,11 @@
             "on",
             "on",
             "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2267,7 +2267,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-26T05:25:43.477Z"
+        "OE_OUTAGE_DATA": "2026-12-26T12:27:35.173Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -2684,7 +2684,7 @@
             "on",
             "on",
             "on",
-            "possible",
+            "on",
             "on",
             "on",
             "on",
@@ -2712,8 +2712,8 @@
             "on",
             "on",
             "on",
-            "off",
-            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2740,8 +2740,8 @@
             "on",
             "on",
             "on",
-            "possible",
-            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2769,8 +2769,8 @@
             "on",
             "on",
             "on",
-            "off",
-            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2797,8 +2797,8 @@
             "on",
             "on",
             "on",
-            "possible",
-            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2826,8 +2826,8 @@
             "on",
             "on",
             "on",
-            "off",
-            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2854,8 +2854,8 @@
             "on",
             "on",
             "on",
-            "possible",
-            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2883,8 +2883,8 @@
             "on",
             "on",
             "on",
-            "off",
-            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2911,7 +2911,7 @@
             "on",
             "on",
             "on",
-            "possible",
+            "on",
             "possible",
             "on",
             "on",
@@ -2987,7 +2987,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-26T05:35:59.898Z"
+        "OE_OUTAGE_DATA": "2026-12-26T09:40:11.889Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -6636,5 +6636,5 @@
     }
   },
   "schema": 1,
-  "updated_at": "2026-12-26T05:50:43+00:00"
+  "updated_at": "2026-12-26T12:59:05+00:00"
 }
