@@ -879,10 +879,10 @@
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -963,10 +963,10 @@
             "on",
             "on",
             "on",
-            "on",
-            "on",
-            "on",
-            "on",
+            "off",
+            "off",
+            "off",
+            "possible",
             "on",
             "on",
             "on",
@@ -1166,7 +1166,7 @@
             "on",
             "on",
             "on",
-            "on",
+            "off",
             "off",
             "off",
             "possible",
@@ -1194,7 +1194,7 @@
             "on",
             "on",
             "on",
-            "on",
+            "off",
             "off",
             "off",
             "possible",
@@ -1213,7 +1213,7 @@
       },
       "source_times": {
         "YASNO · ДТЕК": "2026-12-28T20:15:01+00:00",
-        "YASNO · ЦЕК": "2026-12-28T19:46:22+00:00"
+        "YASNO · ЦЕК": "2026-12-29T05:43:01+00:00"
       },
       "source_url": "https://yasno.com.ua/",
       "status": "ok"
@@ -1402,8 +1402,8 @@
             "on",
             "on",
             "on",
-            "off",
-            "off",
+            "on",
+            "on",
             "off",
             "off",
             "on",
@@ -1430,8 +1430,8 @@
             "on",
             "on",
             "on",
-            "off",
-            "off",
+            "on",
+            "on",
             "off",
             "off",
             "on",
@@ -1567,7 +1567,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-28T23:02:40.716Z"
+        "OE_OUTAGE_DATA": "2026-12-29T04:48:53.138Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -1988,8 +1988,8 @@
             "on",
             "on",
             "on",
+            "on",
             "possible",
-            "off",
             "off",
             "off",
             "off",
@@ -2100,8 +2100,8 @@
             "on",
             "on",
             "on",
+            "on",
             "possible",
-            "off",
             "off",
             "off",
             "off",
@@ -2184,8 +2184,8 @@
             "on",
             "on",
             "on",
+            "on",
             "possible",
-            "off",
             "off",
             "off",
             "off",
@@ -2267,7 +2267,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-28T22:03:01.601Z"
+        "OE_OUTAGE_DATA": "2026-12-29T03:07:10.572Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -2653,8 +2653,8 @@
             "on",
             "on",
             "on",
-            "off",
-            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2681,7 +2681,7 @@
             "on",
             "on",
             "on",
-            "off",
+            "on",
             "possible",
             "on",
             "on",
@@ -2709,7 +2709,7 @@
             "on",
             "on",
             "on",
-            "off",
+            "on",
             "off",
             "possible",
             "on",
@@ -2737,7 +2737,7 @@
             "on",
             "on",
             "on",
-            "possible",
+            "on",
             "off",
             "possible",
             "on",
@@ -2796,8 +2796,8 @@
             "on",
             "possible",
             "off",
-            "off",
             "possible",
+            "on",
             "on",
             "on",
             "possible",
@@ -2825,6 +2825,12 @@
             "on",
             "off",
             "off",
+            "possible",
+            "on",
+            "on",
+            "on",
+            "off",
+            "off",
             "off",
             "possible",
             "on",
@@ -2832,13 +2838,7 @@
             "off",
             "off",
             "off",
-            "possible",
-            "on",
-            "on",
-            "off",
-            "off",
-            "possible",
-            "on"
+            "possible"
           ]
         },
         "4.2": {
@@ -2865,8 +2865,8 @@
             "on",
             "possible",
             "off",
-            "possible",
-            "on"
+            "off",
+            "possible"
           ]
         },
         "5.1": {
@@ -2894,7 +2894,7 @@
             "on",
             "off",
             "off",
-            "possible"
+            "off"
           ]
         },
         "5.2": {
@@ -2908,12 +2908,6 @@
             "on",
             "on",
             "on",
-            "on",
-            "off",
-            "off",
-            "possible",
-            "on",
-            "on",
             "possible",
             "off",
             "off",
@@ -2922,7 +2916,13 @@
             "on",
             "possible",
             "off",
-            "possible"
+            "off",
+            "possible",
+            "on",
+            "on",
+            "possible",
+            "off",
+            "off"
           ]
         },
         "6.1": {
@@ -2961,11 +2961,11 @@
             "on",
             "on",
             "on",
-            "possible",
             "on",
             "on",
             "on",
-            "possible",
+            "on",
+            "on",
             "off",
             "off",
             "possible",
@@ -2987,7 +2987,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-28T22:03:18.883Z"
+        "OE_OUTAGE_DATA": "2026-12-29T08:23:09.332Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -3350,7 +3350,7 @@
       "feedback_url": "https://t.me/OUTAGE_CHAT",
       "queues": {
         "1.1": {
-          "2026-12-28": [
+          "2026-12-29": [
             "on",
             "on",
             "on",
@@ -3378,7 +3378,7 @@
           ]
         },
         "1.2": {
-          "2026-12-28": [
+          "2026-12-29": [
             "on",
             "on",
             "on",
@@ -3406,7 +3406,7 @@
           ]
         },
         "2.1": {
-          "2026-12-28": [
+          "2026-12-29": [
             "on",
             "on",
             "on",
@@ -3434,7 +3434,7 @@
           ]
         },
         "2.2": {
-          "2026-12-28": [
+          "2026-12-29": [
             "on",
             "on",
             "on",
@@ -3462,7 +3462,7 @@
           ]
         },
         "3.1": {
-          "2026-12-28": [
+          "2026-12-29": [
             "on",
             "on",
             "on",
@@ -3490,7 +3490,7 @@
           ]
         },
         "3.2": {
-          "2026-12-28": [
+          "2026-12-29": [
             "on",
             "on",
             "on",
@@ -3518,7 +3518,7 @@
           ]
         },
         "4.1": {
-          "2026-12-28": [
+          "2026-12-29": [
             "on",
             "on",
             "on",
@@ -3546,7 +3546,7 @@
           ]
         },
         "4.2": {
-          "2026-12-28": [
+          "2026-12-29": [
             "on",
             "on",
             "on",
@@ -3574,7 +3574,7 @@
           ]
         },
         "5.1": {
-          "2026-12-28": [
+          "2026-12-29": [
             "on",
             "on",
             "on",
@@ -3602,7 +3602,7 @@
           ]
         },
         "5.2": {
-          "2026-12-28": [
+          "2026-12-29": [
             "on",
             "on",
             "on",
@@ -3630,7 +3630,7 @@
           ]
         },
         "6.1": {
-          "2026-12-28": [
+          "2026-12-29": [
             "on",
             "on",
             "on",
@@ -3658,7 +3658,7 @@
           ]
         },
         "6.2": {
-          "2026-12-28": [
+          "2026-12-29": [
             "on",
             "on",
             "on",
@@ -3691,7 +3691,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2026-12-28T15:56:58.583Z"
+        "OE_OUTAGE_DATA": "2026-12-29T03:32:19.845Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -6804,5 +6804,5 @@
     }
   },
   "schema": 1,
-  "updated_at": "2026-12-29T02:23:59+00:00"
+  "updated_at": "2026-12-29T10:55:31+00:00"
 }
