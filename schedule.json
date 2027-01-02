@@ -1543,7 +1543,7 @@
             "on",
             "on",
             "on",
-            "off",
+            "on",
             "off",
             "off",
             "possible",
@@ -1567,7 +1567,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2027-01-01T22:05:53.893Z"
+        "OE_OUTAGE_DATA": "2027-01-02T05:19:03.852Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -2099,11 +2099,11 @@
             "on",
             "on",
             "on",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2131,12 +2131,12 @@
             "on",
             "on",
             "on",
-            "possible",
-            "off",
-            "off",
-            "off",
-            "off",
-            "possible",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2267,7 +2267,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2027-01-01T22:00:49.088Z"
+        "OE_OUTAGE_DATA": "2027-01-02T05:54:42.453Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -2656,7 +2656,7 @@
             "on",
             "on",
             "on",
-            "off",
+            "on",
             "possible",
             "on",
             "on",
@@ -2684,7 +2684,7 @@
             "on",
             "on",
             "on",
-            "possible",
+            "on",
             "off",
             "possible",
             "on",
@@ -2793,7 +2793,7 @@
             "on",
             "on",
             "on",
-            "possible",
+            "on",
             "on",
             "on",
             "on",
@@ -2821,8 +2821,8 @@
             "on",
             "on",
             "on",
-            "off",
-            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2849,8 +2849,8 @@
             "on",
             "on",
             "on",
-            "possible",
-            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2878,8 +2878,8 @@
             "on",
             "on",
             "on",
-            "off",
-            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2906,9 +2906,9 @@
             "on",
             "on",
             "on",
-            "possible",
-            "off",
-            "possible",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2935,8 +2935,8 @@
             "on",
             "on",
             "on",
-            "off",
-            "possible",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2963,9 +2963,9 @@
             "on",
             "on",
             "on",
-            "possible",
-            "off",
-            "possible",
+            "on",
+            "on",
+            "on",
             "on",
             "on",
             "on",
@@ -2987,7 +2987,7 @@
         "OE_OUTAGE_DATA": "ok"
       },
       "source_times": {
-        "OE_OUTAGE_DATA": "2027-01-01T22:00:55.796Z"
+        "OE_OUTAGE_DATA": "2027-01-02T05:14:03.598Z"
       },
       "source_url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
       "status": "ok"
@@ -6804,5 +6804,5 @@
     }
   },
   "schema": 1,
-  "updated_at": "2027-01-01T23:35:33+00:00"
+  "updated_at": "2027-01-02T06:07:19+00:00"
 }
